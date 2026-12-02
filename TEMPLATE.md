@@ -11,8 +11,10 @@ just a passionate guy who loves to code, learn new things and ultimately craft r
 
 ## Lately building
 - [gymclaw](https://github.com/ignoxx/gymclaw) - personal gym assistant
+- [llama.cpp-m1-max](https://github.com/ignoxx/llama.cpp-m1-max) - custom Metal-fused llama.cpp fork for Apple M1 Max
 - [alyte](https://github.com/ignoxx/alyte) - on-device AI & local-first lab report tracking
 - [dontcrack](https://github.com/ignoxx/dontcrack) - 1v1 webcam game where both players try not to smile
+- [blocker](https://github.com/ignoxx/blocker) - modular blockchain built from scratch in Go
 - [gm-msgpack](https://github.com/ignoxx/gm-msgpack) - pure GML MessagePack for GameMaker
 - [go-gameboy](https://github.com/ignoxx/go-gameboy) - Game Boy emulator in Go
 - [monkey](https://github.com/ignoxx/monkey) - interpreter in Go from scratch
